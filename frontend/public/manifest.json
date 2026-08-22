@@ -1,0 +1,21 @@
+{
+  "name": "MedLab Maroc",
+  "short_name": "MedLab",
+  "description": "Professional Medical Laboratory Management System",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F7F4",
+  "theme_color": "#0A1628",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["medical", "health", "productivity"],
+  "lang": "fr",
+  "dir": "auto"
+}

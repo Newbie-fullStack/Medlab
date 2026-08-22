@@ -1,0 +1,92 @@
+{
+  "common": {
+    "welcome": "Bienvenue",
+    "login": "Connexion",
+    "register": "S'inscrire",
+    "logout": "Déconnexion",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "loading": "Chargement...",
+    "submit": "Soumettre",
+    "close": "Fermer",
+    "back": "Retour",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "yes": "Oui",
+    "no": "Non",
+    "confirm": "Confirmer",
+    "success": "Succès",
+    "error": "Erreur",
+    "warning": "Attention",
+    "info": "Information"
+  },
+  "nav": {
+    "home": "Accueil",
+    "services": "Services",
+    "about": "À propos",
+    "pricing": "Tarifs",
+    "contact": "Contact",
+    "blog": "Blog",
+    "faq": "FAQ",
+    "dashboard": "Tableau de bord",
+    "appointments": "Rendez-vous",
+    "results": "Résultats",
+    "invoices": "Factures",
+    "profile": "Profil"
+  },
+  "auth": {
+    "email": "Email",
+    "phone": "Téléphone",
+    "password": "Mot de passe",
+    "confirmPassword": "Confirmer le mot de passe",
+    "forgotPassword": "Mot de passe oublié?",
+    "rememberMe": "Se souvenir de moi",
+    "alreadyHaveAccount": "Vous avez déjà un compte?",
+    "dontHaveAccount": "Vous n'avez pas de compte?",
+    "signIn": "Se connecter",
+    "signUp": "S'inscrire",
+    "verifyOTP": "Vérifier le code OTP",
+    "enterOTP": "Entrez le code reçu",
+    "resendOTP": "Renvoyer le code",
+    "resetPassword": "Réinitialiser le mot de passe"
+  },
+  "patient": {
+    "dashboard": {
+      "title": "Tableau de bord patient",
+      "nextAppointment": "Prochain rendez-vous",
+      "pendingResults": "Résultats en attente",
+      "recentActivity": "Activité récente"
+    },
+    "appointments": {
+      "title": "Mes rendez-vous",
+      "book": "Prendre rendez-vous",
+      "type": "Type de rendez-vous",
+      "lab": "Au laboratoire",
+      "home": "À domicile",
+      "selectDate": "Sélectionner une date",
+      "selectTime": "Sélectionner une heure",
+      "uploadPrescription": "Télécharger l'ordonnance",
+      "cancel": "Annuler le rendez-vous",
+      "reschedule": "Reprogrammer"
+    },
+    "results": {
+      "title": "Mes résultats",
+      "viewDetails": "Voir les détails",
+      "download": "Télécharger PDF",
+      "share": "Partager",
+      "aiInterpretation": "Interprétation IA",
+      "trends": "Tendances"
+    }
+  },
+  "footer": {
+    "aboutUs": "À propos de nous",
+    "services": "Services",
+    "contact": "Contact",
+    "followUs": "Suivez-nous",
+    "allRightsReserved": "Tous droits réservés"
+  }
+}

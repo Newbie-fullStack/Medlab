@@ -1,0 +1,151 @@
+version: '3.8'
+
+services:
+  app:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: medlab_app
+    restart: unless-stopped
+    working_dir: /var/www
+    volumes:
+      - ./backend:/var/www
+      - ./backend/storage:/var/www/storage
+    networks:
+      - medlab
+    depends_on:
+      - mysql
+      - redis
+    environment:
+      - DB_HOST=mysql
+      - DB_DATABASE=medlab
+      - DB_USERNAME=medlab_user
+      - DB_PASSWORD=medlab_pass
+      - REDIS_HOST=redis
+
+  nginx:
+    image: nginx:alpine
+    container_name: medlab_nginx
+    restart: unless-stopped
+    ports:
+      - "8000:80"
+    volumes:
+      - ./backend:/var/www
+      - ./docker/nginx/conf.d:/etc/nginx/conf.d
+    networks:
+      - medlab
+    depends_on:
+      - app
+
+  mysql:
+    image: mysql:8.0
+    container_name: medlab_mysql
+    restart: unless-stopped
+    ports:
+      - "3306:3306"
+    environment:
+      MYSQL_DATABASE: medlab
+      MYSQL_USER: medlab_user
+      MYSQL_PASSWORD: medlab_pass
+      MYSQL_ROOT_PASSWORD: root_pass
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ./docker/mysql/my.cnf:/etc/mysql/conf.d/my.cnf
+    networks:
+      - medlab
+    command: --default-authentication-plugin=mysql_native_password
+
+  redis:
+    image: redis:7-alpine
+    container_name: medlab_redis
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    networks:
+      - medlab
+    command: redis-server --appendonly yes
+
+  horizon:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: medlab_horizon
+    restart: unless-stopped
+    working_dir: /var/www
+    volumes:
+      - ./backend:/var/www
+    networks:
+      - medlab
+    depends_on:
+      - mysql
+      - redis
+    command: php artisan horizon
+
+  meilisearch:
+    image: getmeili/meilisearch:v1.5
+    container_name: medlab_meilisearch
+    restart: unless-stopped
+    ports:
+      - "7700:7700"
+    volumes:
+      - meilisearch_data:/meili_data
+    networks:
+      - medlab
+    environment:
+      MEILI_ENV: development
+      MEILI_MASTER_KEY: masterKey123456789
+
+  soketi:
+    image: quay.io/soketi/soketi:1.6-16-debian
+    container_name: medlab_soketi
+    restart: unless-stopped
+    ports:
+      - "6001:6001"
+      - "9601:9601"
+    networks:
+      - medlab
+    environment:
+      SOKETI_DEBUG: '1'
+      SOKETI_DEFAULT_APP_ID: 'medlab-app'
+      SOKETI_DEFAULT_APP_KEY: 'medlab-key'
+      SOKETI_DEFAULT_APP_SECRET: 'medlab-secret'
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile.dev
+    container_name: medlab_frontend
+    restart: unless-stopped
+    ports:
+      - "5173:5173"
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    networks:
+      - medlab
+    environment:
+      - VITE_API_BASE_URL=http://localhost:8000/api/v1
+      - VITE_PUSHER_KEY=medlab-key
+      - VITE_PUSHER_HOST=localhost
+      - VITE_PUSHER_PORT=6001
+
+  mailpit:
+    image: axllent/mailpit:latest
+    container_name: medlab_mailpit
+    restart: unless-stopped
+    ports:
+      - "1025:1025"
+      - "8025:8025"
+    networks:
+      - medlab
+
+networks:
+  medlab:
+    driver: bridge
+
+volumes:
+  mysql_data:
+  redis_data:
+  meilisearch_data:

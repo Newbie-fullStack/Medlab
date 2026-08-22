@@ -1,0 +1,92 @@
+{
+  "common": {
+    "welcome": "مرحبا",
+    "login": "تسجيل الدخول",
+    "register": "التسجيل",
+    "logout": "تسجيل الخروج",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "search": "بحث",
+    "filter": "تصفية",
+    "loading": "جاري التحميل...",
+    "submit": "إرسال",
+    "close": "إغلاق",
+    "back": "رجوع",
+    "next": "التالي",
+    "previous": "السابق",
+    "yes": "نعم",
+    "no": "لا",
+    "confirm": "تأكيد",
+    "success": "نجاح",
+    "error": "خطأ",
+    "warning": "تحذير",
+    "info": "معلومات"
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "services": "الخدمات",
+    "about": "من نحن",
+    "pricing": "الأسعار",
+    "contact": "اتصل بنا",
+    "blog": "المدونة",
+    "faq": "الأسئلة الشائعة",
+    "dashboard": "لوحة التحكم",
+    "appointments": "المواعيد",
+    "results": "النتائج",
+    "invoices": "الفواتير",
+    "profile": "الملف الشخصي"
+  },
+  "auth": {
+    "email": "البريد الإلكتروني",
+    "phone": "الهاتف",
+    "password": "كلمة المرور",
+    "confirmPassword": "تأكيد كلمة المرور",
+    "forgotPassword": "نسيت كلمة المرور؟",
+    "rememberMe": "تذكرني",
+    "alreadyHaveAccount": "هل لديك حساب؟",
+    "dontHaveAccount": "ليس لديك حساب؟",
+    "signIn": "تسجيل الدخول",
+    "signUp": "إنشاء حساب",
+    "verifyOTP": "التحقق من رمز OTP",
+    "enterOTP": "أدخل الرمز المستلم",
+    "resendOTP": "إعادة إرسال الرمز",
+    "resetPassword": "إعادة تعيين كلمة المرور"
+  },
+  "patient": {
+    "dashboard": {
+      "title": "لوحة تحكم المريض",
+      "nextAppointment": "الموعد القادم",
+      "pendingResults": "النتائج المعلقة",
+      "recentActivity": "النشاط الأخير"
+    },
+    "appointments": {
+      "title": "مواعيدي",
+      "book": "حجز موعد",
+      "type": "نوع الموعد",
+      "lab": "في المختبر",
+      "home": "في المنزل",
+      "selectDate": "اختر التاريخ",
+      "selectTime": "اختر الوقت",
+      "uploadPrescription": "تحميل الوصفة الطبية",
+      "cancel": "إلغاء الموعد",
+      "reschedule": "إعادة الجدولة"
+    },
+    "results": {
+      "title": "نتائجي",
+      "viewDetails": "عرض التفاصيل",
+      "download": "تحميل PDF",
+      "share": "مشاركة",
+      "aiInterpretation": "التفسير بالذكاء الاصطناعي",
+      "trends": "الاتجاهات"
+    }
+  },
+  "footer": {
+    "aboutUs": "من نحن",
+    "services": "الخدمات",
+    "contact": "اتصل بنا",
+    "followUs": "تابعنا",
+    "allRightsReserved": "جميع الحقوق محفوظة"
+  }
+}

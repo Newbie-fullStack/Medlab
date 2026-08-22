@@ -1,0 +1,92 @@
+{
+  "common": {
+    "welcome": "Welcome",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "search": "Search",
+    "filter": "Filter",
+    "loading": "Loading...",
+    "submit": "Submit",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "yes": "Yes",
+    "no": "No",
+    "confirm": "Confirm",
+    "success": "Success",
+    "error": "Error",
+    "warning": "Warning",
+    "info": "Information"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "about": "About",
+    "pricing": "Pricing",
+    "contact": "Contact",
+    "blog": "Blog",
+    "faq": "FAQ",
+    "dashboard": "Dashboard",
+    "appointments": "Appointments",
+    "results": "Results",
+    "invoices": "Invoices",
+    "profile": "Profile"
+  },
+  "auth": {
+    "email": "Email",
+    "phone": "Phone",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "forgotPassword": "Forgot password?",
+    "rememberMe": "Remember me",
+    "alreadyHaveAccount": "Already have an account?",
+    "dontHaveAccount": "Don't have an account?",
+    "signIn": "Sign in",
+    "signUp": "Sign up",
+    "verifyOTP": "Verify OTP",
+    "enterOTP": "Enter the code received",
+    "resendOTP": "Resend code",
+    "resetPassword": "Reset password"
+  },
+  "patient": {
+    "dashboard": {
+      "title": "Patient Dashboard",
+      "nextAppointment": "Next Appointment",
+      "pendingResults": "Pending Results",
+      "recentActivity": "Recent Activity"
+    },
+    "appointments": {
+      "title": "My Appointments",
+      "book": "Book Appointment",
+      "type": "Appointment Type",
+      "lab": "At Laboratory",
+      "home": "At Home",
+      "selectDate": "Select Date",
+      "selectTime": "Select Time",
+      "uploadPrescription": "Upload Prescription",
+      "cancel": "Cancel Appointment",
+      "reschedule": "Reschedule"
+    },
+    "results": {
+      "title": "My Results",
+      "viewDetails": "View Details",
+      "download": "Download PDF",
+      "share": "Share",
+      "aiInterpretation": "AI Interpretation",
+      "trends": "Trends"
+    }
+  },
+  "footer": {
+    "aboutUs": "About Us",
+    "services": "Services",
+    "contact": "Contact",
+    "followUs": "Follow Us",
+    "allRightsReserved": "All Rights Reserved"
+  }
+}
